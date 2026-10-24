@@ -1,0 +1,49 @@
+name: Bug report
+description: The button is missing or doesn't remove videos
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Most breakages come from YouTube changing its page layout. The details below help find what changed.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: extension-version
+    attributes:
+      label: Extension version
+      description: Shown on chrome://extensions or about:addons
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 141, Firefox 144, Edge 141...
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: YouTube language
+      placeholder: English, Türkçe...
+  - type: dropdown
+    id: menu
+    attributes:
+      label: Does removing via the ⋮ menu by hand still work?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+  - type: textarea
+    id: console
+    attributes:
+      label: Console errors
+      description: Open DevTools (F12) → Console, then click the ✕ button. Paste any errors here.
+      render: text
