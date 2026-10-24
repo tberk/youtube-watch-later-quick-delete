@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check syntax
+        run: |
+          node --check src/content.js
+          for f in manifest.json _locales/*/messages.json; do jq empty "$f"; done
+
+      - name: Lint for Firefox
+        run: npx --yes web-ext@8 lint --self-hosted --ignore-files 'docs/**' 'store/**' 'scripts/**'
+
+      - name: Package
+        run: ./scripts/package.sh
