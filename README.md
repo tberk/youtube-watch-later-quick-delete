@@ -1,6 +1,6 @@
 
 <div align="center">
-    <img src="assets/logo-128.png" width="128" height="128" >
+    <img src="icons/icon-128.png" width="128" height="128" >
 </div>
 
 # Watch Later Quick Delete for YouTube
@@ -38,5 +38,5 @@ Compatible with all **Chromium-based browsers**:
 2. Click the **✕** icon next to the video number to remove it.
 
 <div align="center">
-    <img src="assets/ss-dark.png">
+    <img src="docs/images/screenshot-dark.png">
 </div>
