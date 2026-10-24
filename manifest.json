@@ -3,9 +3,13 @@
   "name": "Watch Later Quick Delete for Youtube",
   "description": "Adds a button to quickly delete videos from your Watch Later playlist.",
   "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
     "128": "icons/icon-128.png"
   },
   "version": "1.0.2",
+  "homepage_url": "https://github.com/tberk/youtube-watch-later-quick-delete",
   "content_scripts": [
     {
       "matches": [
