@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "Daha Sonra İzle oynatma listenizdeki videoları hızlıca silmek için bir düğme ekler."
+  },
+  "removeButtonTitle": {
+    "message": "Daha Sonra İzle'den kaldır"
+  },
+  "removeFailed": {
+    "message": "Video kaldırılamadı. Bunun yerine ⋮ menüsünü deneyin."
+  }
+}

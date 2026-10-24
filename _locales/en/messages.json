@@ -1,0 +1,16 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "Adds a button to quickly delete videos from your Watch Later playlist."
+  },
+  "removeButtonTitle": {
+    "message": "Remove from Watch later",
+    "description": "Tooltip and accessible label of the delete button"
+  },
+  "removeFailed": {
+    "message": "Could not remove video. Try the ⋮ menu instead.",
+    "description": "Tooltip shown briefly when removing a video fails"
+  }
+}
