@@ -41,15 +41,16 @@ function findRemoveItem() {
     .find(item => item.offsetParent !== null && isTrashItem(item));
 }
 
-// Resolves with the first truthy value of `check`, or null after `timeout` ms
-function waitFor(check, timeout) {
+// Resolves with the first truthy value of `check`, or null after `timeout` ms.
+// Polls with setTimeout rather than requestAnimationFrame, which pauses in background tabs.
+function waitFor(check, timeout, interval = 50) {
   return new Promise(resolve => {
     const start = performance.now();
     const tick = () => {
       const result = check();
       if (result) return resolve(result);
       if (performance.now() - start > timeout) return resolve(null);
-      requestAnimationFrame(tick);
+      setTimeout(tick, interval);
     };
     tick();
   });
