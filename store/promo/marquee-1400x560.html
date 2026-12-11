@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marquee promo tile (1400x560)</title>
+<link rel="stylesheet" href="promo.css">
+<style>
+  body {
+    width: 1400px;
+    height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 0 0 0 96px;
+  }
+
+  .intro { width: 560px; flex-shrink: 0; }
+  .logo { width: 132px; height: 132px; margin-bottom: 34px; }
+  h1 { font-size: 64px; }
+  .tagline { margin-top: 18px; font-size: 26px; }
+
+  .features {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    padding: 0;
+    list-style: none;
+  }
+  .features li {
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  /* Stylised Watch Later list, bleeding off the right edge */
+  .list {
+    position: absolute;
+    left: 740px;
+    top: 52px;
+    width: 760px;
+    padding: 14px;
+    border-radius: 24px;
+    background: var(--panel);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+    transform: rotate(-3deg);
+    transform-origin: left top;
+  }
+  .row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 12px;
+    border-radius: 14px;
+  }
+  .row + .row { margin-top: 4px; }
+  .row.hover { background: var(--row-hover); }
+  .row.removing { opacity: 0.35; }
+
+  .num { width: 18px; color: #aaa; font-size: 18px; text-align: center; }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: #aaa;
+  }
+  .btn svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+  .hover .btn { background: #3a3f48; color: var(--accent); }
+
+  .thumb {
+    position: relative;
+    width: 176px;
+    height: 99px;
+    flex-shrink: 0;
+    border-radius: 10px;
+  }
+  .thumb::after {
+    content: attr(data-time);
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.75);
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .t1 { background: linear-gradient(135deg, #4facfe, #7b5cff); }
+  .t2 { background: linear-gradient(135deg, #f7971e, #ff5e62); }
+  .t3 { background: linear-gradient(135deg, #43e97b, #1f9e89); }
+  .t4 { background: linear-gradient(135deg, #f093fb, #8f5cff); }
+
+  .meta { flex: 1; }
+  .bar { height: 14px; border-radius: 7px; background: var(--bar); }
+  .bar + .bar { margin-top: 12px; height: 11px; background: var(--bar-muted); }
+
+  .cursor {
+    position: absolute;
+    left: 74px;
+    top: 196px;
+    width: 30px;
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5));
+  }
+</style>
+</head>
+<body>
+  <div class="intro">
+    <div class="logo"><img src="../logo-1024.png" alt=""></div>
+    <h1>Watch Later<br>Quick Delete</h1>
+    <p class="tagline">Remove Watch Later videos in <span class="x">one click</span>.</p>
+    <ul class="features">
+      <li>Every language</li>
+      <li>Light &amp; dark</li>
+      <li>No permissions</li>
+    </ul>
+  </div>
+
+  <div class="list" aria-hidden="true">
+    <div class="row">
+      <span class="num">1</span>
+      <span class="btn"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+      <span class="thumb t1" data-time="12:04"></span>
+      <span class="meta"><div class="bar" style="width: 88%"></div><div class="bar" style="width: 52%"></div></span>
+    </div>
+    <div class="row hover">
+      <span class="num">2</span>
+      <span class="btn"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+      <span class="thumb t2" data-time="7:52"></span>
+      <span class="meta"><div class="bar" style="width: 76%"></div><div class="bar" style="width: 44%"></div></span>
+    </div>
+    <div class="row removing">
+      <span class="num">3</span>
+      <span class="btn"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+      <span class="thumb t3" data-time="3:21"></span>
+      <span class="meta"><div class="bar" style="width: 82%"></div><div class="bar" style="width: 58%"></div></span>
+    </div>
+    <div class="row">
+      <span class="num">4</span>
+      <span class="btn"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+      <span class="thumb t4" data-time="25:10"></span>
+      <span class="meta"><div class="bar" style="width: 70%"></div><div class="bar" style="width: 40%"></div></span>
+    </div>
+    <svg class="cursor" viewBox="0 0 24 24"><path d="M5 2l14 11.5-6.2.6 3.8 7.6-2.8 1.3-3.7-7.7L5 20z" fill="#fff" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/></svg>
+  </div>
+</body>
+</html>
