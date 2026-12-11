@@ -84,9 +84,19 @@ Optionally, also translate the store description: copy
 
 For maintainers:
 
-1. Bump `version` in `manifest.json` and move the `[Unreleased]` notes in
-   [CHANGELOG.md](CHANGELOG.md) under the new version.
-2. Commit as `chore(release): x.y.z`, then tag and push:
-   `git tag vx.y.z && git push --follow-tags`. The release workflow checks the
-   tag matches the manifest and attaches the zip to a GitHub release.
-3. Upload that zip to the Chrome Web Store and addons.mozilla.org.
+1. Make sure the changes are listed under `[Unreleased]` in
+   [CHANGELOG.md](CHANGELOG.md), then on an up-to-date `main` run:
+
+   ```bash
+   ./scripts/release.sh x.y.z
+   ```
+
+   It runs the checks, bumps `version` in `manifest.json`, moves the
+   `[Unreleased]` notes under the new version, commits as
+   `chore(release): x.y.z`, adds an annotated `vx.y.z` tag and builds
+   `dist/watch-later-quick-delete-vx.y.z.zip` (ignored by git). It asks before
+   pushing.
+2. Once pushed, the release workflow checks the tag matches the manifest and
+   attaches the same zip to a GitHub release.
+3. Upload the zip to the Chrome Web Store and addons.mozilla.org, and paste
+   any changed [store listings](store/listings/).
