@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "「後で見る」再生リストの動画をすばやく削除するボタンを追加します。"
+  },
+  "removeButtonTitle": {
+    "message": "「後で見る」から削除"
+  },
+  "removeFailed": {
+    "message": "動画を削除できませんでした。代わりに ⋮ メニューをお試しください。"
+  }
+}
