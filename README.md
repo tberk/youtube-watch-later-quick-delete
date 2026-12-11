@@ -1,9 +1,5 @@
 <div align="center">
-  <img src="icons/icon-128.png" width="128" height="128" alt="Watch Later Quick Delete logo">
-
-  <h1>Watch Later Quick Delete for YouTube</h1>
-
-  <p>Remove videos from your YouTube <strong>Watch Later</strong> playlist with a single click.</p>
+  <img src="docs/images/cover.png" width="1280" alt="Watch Later Quick Delete for YouTube: remove videos from your YouTube Watch Later playlist in one click">
 
   <p>
     <a href="https://chromewebstore.google.com/detail/watch-later-quick-delete/lejcgdjekdikgfoofkjhmbabcgjnoklg"><img alt="Chrome Web Store version" src="https://img.shields.io/chrome-web-store/v/lejcgdjekdikgfoofkjhmbabcgjnoklg?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white"></a>

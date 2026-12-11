@@ -14,9 +14,9 @@
   }
 
   .intro { width: 560px; flex-shrink: 0; }
-  .logo { width: 132px; height: 132px; margin-bottom: 34px; }
-  h1 { font-size: 64px; }
-  .tagline { margin-top: 18px; font-size: 26px; }
+  .logo { width: 112px; height: 112px; margin-bottom: 36px; }
+  h1 { font-size: 66px; }
+  .tagline { margin-top: 20px; font-size: 25px; }
 
   .features {
     display: flex;
@@ -27,10 +27,12 @@
   }
   .features li {
     padding: 8px 16px;
+    border: 1px solid var(--line);
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.1);
-    font-size: 17px;
-    font-weight: 600;
+    background: rgba(255, 255, 255, 0.05);
+    color: #d6d8de;
+    font-size: 16px;
+    font-weight: 500;
   }
 
   /* Stylised Watch Later list, bleeding off the right edge */
@@ -40,9 +42,10 @@
     top: 52px;
     width: 760px;
     padding: 14px;
+    border: 1px solid var(--line);
     border-radius: 24px;
     background: var(--panel);
-    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 120px rgba(229, 55, 46, 0.08);
     transform: rotate(-3deg);
     transform-origin: left top;
   }
@@ -58,7 +61,7 @@
   .row.hover { background: var(--row-hover); }
   .row.removing { opacity: 0.35; }
 
-  .num { width: 18px; color: #aaa; font-size: 18px; text-align: center; }
+  .num { width: 18px; color: #6f727b; font-size: 18px; text-align: center; }
   .btn {
     display: flex;
     align-items: center;
@@ -66,7 +69,7 @@
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    color: #aaa;
+    color: #8a8d96;
   }
   .btn svg {
     width: 22px;
@@ -76,7 +79,7 @@
     stroke-width: 2;
     stroke-linecap: round;
   }
-  .hover .btn { background: #3a3f48; color: var(--accent); }
+  .hover .btn { background: #3a2326; color: var(--accent); }
 
   .thumb {
     position: relative;
@@ -116,7 +119,7 @@
 </head>
 <body>
   <div class="intro">
-    <div class="logo"><img src="../logo-1024.png" alt=""></div>
+    <img class="logo" src="../../icons/icon.svg" alt="">
     <h1>Watch Later<br>Quick Delete</h1>
     <p class="tagline">Remove Watch Later videos in <span class="x">one click</span>.</p>
     <ul class="features">

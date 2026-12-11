@@ -6,6 +6,9 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+- New icon.
+
 ## [1.2.0] - 2026-12-11
 
 ### Added

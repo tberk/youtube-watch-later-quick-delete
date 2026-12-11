@@ -12,6 +12,6 @@ Both stores take each field per language:
 | Summary     | `extDescription`, read from the package            | paste `extDescription`                   |
 | Description | paste `<code>.txt` (Store listing → language menu) | paste `<code>.txt` (Edit Product Page)   |
 
-Screenshots and the promo logo are in [`store/`](..). The promo tiles in
-[`store/promo/`](../promo) are rendered from their HTML sources with
-`./scripts/promo.sh`.
+Screenshots and the promo logo are in [`store/`](..). The promo logo and the
+promo tiles in [`store/promo/`](../promo) are rendered from their sources with
+`./scripts/images.sh`.
