@@ -1,10 +1,18 @@
 #!/usr/bin/env bash
-# Renders the store promo tiles in store/promo/*.html to PNG with a headless
-# Chromium browser. Set CHROME to the browser binary if it isn't found.
-# The stores require 24-bit PNGs, so the alpha channel is dropped.
+# Renders the project's images from their sources with a headless Chromium
+# browser. Set CHROME to the browser binary if it isn't found.
+#
+#   icons/icon.svg               -> icons/icon-{32,48,128}.png, store/logo-1024.png
+#   icons/icon-16.svg            -> icons/icon-16.png (heavier strokes for the toolbar)
+#   store/promo/<name>-WxH.html  -> store/promo/<name>-WxH.png (24-bit, as the stores require)
+#   docs/images/<name>-WxH.html  -> docs/images/<name>.png (2x, for sharp README display)
+#
+# The promo tiles and the README cover load their fonts from Google Fonts, so
+# rendering them needs a network connection.
 set -euo pipefail
 
-cd "$(dirname "$0")/../store/promo"
+cd "$(dirname "$0")/.."
+root=$PWD
 
 if [[ -z "${CHROME:-}" ]]; then
   for candidate in \
@@ -22,13 +30,20 @@ if [[ -z "${CHROME:-}" ]]; then
 fi
 : "${CHROME:?No Chromium browser found; set CHROME}"
 
-for html in *.html; do
-  name=${html%.html}
-  size=${name##*-}
-  png="$name.png"
-  "$CHROME" --headless --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
-    --window-size="${size/x/,}" --screenshot="$PWD/$png" "file://$PWD/$html" 2>/dev/null
-  python3 - "$png" <<'PY'
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+# shot <url> <width> <height> <scale> <out.png>
+shot() {
+  "$CHROME" --headless --disable-gpu --hide-scrollbars \
+    --force-device-scale-factor="$4" --default-background-color=00000000 \
+    --virtual-time-budget=5000 --window-size="$2,$3" \
+    --screenshot="$5" "$1" >/dev/null 2>&1
+}
+
+# drop_alpha <file.png>: rewrites an 8-bit RGBA PNG as 8-bit RGB.
+drop_alpha() {
+  python3 - "$1" <<'PY'
 import struct, sys, zlib
 
 path = sys.argv[1]
@@ -70,5 +85,42 @@ with open(path, "wb") as f:
     f.write(chunk(b"IDAT", zlib.compress(bytes(out), 9)))
     f.write(chunk(b"IEND", b""))
 PY
-  echo "store/promo/$png"
+}
+
+# icon <svg> <size> <padding> <out.png>: the 128px icon keeps a transparent margin,
+# as the Chrome Web Store recommends; the small toolbar sizes fill the canvas.
+icon() {
+  local svg=$1
+  shift
+  local page="$tmp/icon-$1.html"
+  cat >"$page" <<EOF
+<!doctype html>
+<style>html, body { margin: 0; background: transparent; }
+img { display: block; box-sizing: border-box; width: $1px; height: $1px; padding: $2px; }</style>
+<img src="file://$root/$svg" alt="">
+EOF
+  shot "file://$page" "$1" "$1" 1 "$root/$3"
+  echo "$3"
+}
+
+icon icons/icon-16.svg 16 0 icons/icon-16.png
+icon icons/icon.svg 32 0 icons/icon-32.png
+icon icons/icon.svg 48 0 icons/icon-48.png
+icon icons/icon.svg 128 8 icons/icon-128.png
+icon icons/icon.svg 1024 0 store/logo-1024.png
+
+for html in store/promo/*.html; do
+  name=${html%.html}
+  size=${name##*-}
+  shot "file://$root/$html" "${size%x*}" "${size#*x}" 1 "$root/$name.png"
+  drop_alpha "$name.png"
+  echo "$name.png"
+done
+
+for html in docs/images/*.html; do
+  name=${html%.html}
+  size=${name##*-}
+  png="${name%-*}.png"
+  shot "file://$root/$html" "${size%x*}" "${size#*x}" 2 "$root/$png"
+  echo "$png"
 done

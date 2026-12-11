@@ -23,9 +23,9 @@ Reload the extension and the YouTube tab after each change, then test on your
 
 ```
 src/          content script and styles
-icons/        extension icons
+icons/        extension icons (SVG sources and rendered PNGs)
 _locales/     translations
-docs/images/  README screenshots
+docs/images/  README cover and screenshots
 store/        store listing assets (not shipped)
 scripts/      build scripts
 ```
@@ -59,6 +59,13 @@ npx --yes web-ext@8 lint --self-hosted --ignore-files 'docs/**' 'store/**' 'scri
 
 Before opening a pull request, also check by hand in Chrome and Firefox, in
 YouTube's light and dark themes.
+
+## Images
+
+The icons, the store promo logo and tiles, and the README cover are rendered
+from their sources (`icons/*.svg`, `store/promo/*.html`,
+`docs/images/*.html`) with a headless Chromium browser. After changing a
+source, run `./scripts/images.sh` and commit the updated PNGs.
 
 ## Pull requests
 

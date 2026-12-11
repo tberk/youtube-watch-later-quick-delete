@@ -10,6 +10,6 @@ out="dist/watch-later-quick-delete-v${version}.zip"
 
 mkdir -p dist
 rm -f "$out"
-zip -qr "$out" manifest.json src icons _locales -x '*.DS_Store'
+zip -qr "$out" manifest.json src icons _locales -x '*.DS_Store' 'icons/*.svg'
 
 echo "$out"
