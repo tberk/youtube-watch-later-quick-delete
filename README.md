@@ -17,78 +17,29 @@
   </picture>
 </div>
 
-## ✨ Features
-
 YouTube makes you open the **⋮** menu and pick **Remove from Watch later** for every video. This extension adds a **✕** button to each row that does it in one click.
 
-- **One-click removal** – no menus.
-- **Works in every language** – the remove option is found by its icon, not its text.
-- **Theme aware** – matches YouTube's light and dark modes.
-- **Private** – requests no permissions and collects no data. See [PRIVACY.md](PRIVACY.md).
-- **Lightweight** – a few KB of plain JavaScript, no dependencies.
+- **Works in every language**: the remove option is found by its icon, not its text.
+- **Theme aware**: matches YouTube's light and dark modes.
+- **Private**: no permissions, no data collected ([privacy policy](PRIVACY.md)).
+- **Lightweight**: a few KB of plain JavaScript, no dependencies.
 
-## 📦 Installation
+## Install
 
-### Chrome Web Store
+[**Get it from the Chrome Web Store**](https://chromewebstore.google.com/detail/watch-later-quick-delete/lejcgdjekdikgfoofkjhmbabcgjnoklg). Works in Chrome, Edge, Brave, Vivaldi, Opera and other Chromium browsers.
 
-[**Install from the Chrome Web Store**](https://chromewebstore.google.com/detail/watch-later-quick-delete/lejcgdjekdikgfoofkjhmbabcgjnoklg). Works in Chrome, Edge, Brave, Vivaldi, Opera and other Chromium browsers.
+For Firefox (140+) or to run from source, see [CONTRIBUTING.md](CONTRIBUTING.md#development-setup).
 
-### From source
+## Usage
 
-**Chromium browsers**
+Open your [Watch Later playlist](https://www.youtube.com/playlist?list=WL) and click the **✕** next to a video.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/tberk/youtube-watch-later-quick-delete.git
-   ```
-2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select the cloned folder.
+The row fades out while the video is removed. If the ✕ shakes red instead, remove the video with the **⋮** menu and please [report it](https://github.com/tberk/youtube-watch-later-quick-delete/issues/new?template=bug_report.yml). The extension clicks YouTube's own menu for you, so YouTube layout changes can break it until it is updated.
 
-**Firefox** (140 or later)
+## Contributing
 
-1. Open `about:debugging#/runtime/this-firefox`.
-2. Click **Load Temporary Add-on…** and select `manifest.json`.
+Bug reports, fixes and translations are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## 📖 Usage
-
-1. Open your [Watch Later playlist](https://www.youtube.com/playlist?list=WL).
-2. Click the **✕** next to a video's number.
-
-The row fades out while the video is removed. If the ✕ shakes red instead, YouTube's menu didn't respond; remove the video with the **⋮** menu and please [report it](https://github.com/tberk/youtube-watch-later-quick-delete/issues/new?template=bug_report.yml).
-
-## ⚙️ How it works
-
-A content script adds the button to each `ytd-playlist-video-renderer` row on the Watch Later page. On click, it opens the row's own **⋮** menu (hidden from view), finds the item with the trash-can icon and clicks it. It makes no requests of its own, so YouTube handles the removal exactly as if you did it by hand.
-
-This also means it depends on YouTube's page layout. When YouTube changes it, the extension may need an update.
-
-## 🛠 Development
-
-```
-src/          content script and styles
-icons/        extension icons
-_locales/     translations
-docs/images/  README screenshots
-store/        store listing assets (not shipped)
-scripts/      build scripts
-```
-
-Build the zip for store uploads (written to `dist/`):
-
-```bash
-./scripts/package.sh
-```
-
-### Releasing
-
-1. Bump `version` in `manifest.json` and move the [Unreleased] notes in [CHANGELOG.md](CHANGELOG.md) under the new version.
-2. Tag and push, for example `git tag v1.1.0 && git push --tags`. The release workflow attaches the zip to a GitHub release.
-3. Upload that zip to the Chrome Web Store (and addons.mozilla.org).
-
-### Translations
-
-To add a language, copy `_locales/en/messages.json` to `_locales/<code>/messages.json` and translate the `message` values. Pull requests are welcome.
-
-## 📄 License
+## License
 
 [MIT](LICENSE)
