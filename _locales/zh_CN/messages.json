@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "添加一个按钮，快速从“稍后观看”播放列表中删除视频。"
+  },
+  "removeButtonTitle": {
+    "message": "从“稍后观看”中移除"
+  },
+  "removeFailed": {
+    "message": "无法移除视频。请改用 ⋮ 菜单。"
+  }
+}

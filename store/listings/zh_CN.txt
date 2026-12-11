@@ -1,0 +1,25 @@
+只需点击一下，即可从 YouTube 的“稍后观看”播放列表中移除视频。
+
+在 YouTube 上，每移除一个视频都要打开 ⋮ 菜单并选择移除选项。Watch Later Quick Delete 会在“稍后观看”播放列表中的每个视频旁添加一个 ✕ 按钮，一键完成移除。
+
+功能
+• 一键移除：点击 ✕，视频即被移除。移除过程中该行会逐渐淡出。
+• 支持 YouTube 的所有语言：通过图标而非文字识别移除选项。
+• 适配 YouTube 的浅色和深色主题。
+• 支持键盘操作。
+• 轻量：仅几 KB 的纯 JavaScript，无任何依赖。
+
+隐私
+• 不请求任何权限。
+• 不收集、存储或发送任何数据。
+• 无分析或跟踪。
+本扩展只是替你点击 YouTube 自带的移除选项，与你手动操作完全相同。
+
+使用方法
+1. 打开你的“稍后观看”播放列表（youtube.com/playlist?list=WL）。
+2. 点击视频旁的 ✕。
+
+如果 ✕ 变红并抖动，可能是 YouTube 更改了页面布局。请通过 ⋮ 菜单移除该视频，并在 GitHub 上反馈问题：
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+开源（MIT 许可证）：https://github.com/tberk/youtube-watch-later-quick-delete
