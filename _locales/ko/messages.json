@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "'나중에 볼 동영상' 재생목록에서 동영상을 빠르게 삭제하는 버튼을 추가합니다."
+  },
+  "removeButtonTitle": {
+    "message": "'나중에 볼 동영상'에서 삭제"
+  },
+  "removeFailed": {
+    "message": "동영상을 삭제하지 못했습니다. 대신 ⋮ 메뉴를 사용해 보세요."
+  }
+}

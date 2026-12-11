@@ -1,0 +1,25 @@
+Hapus video dari playlist Tonton Nanti YouTube Anda hanya dengan satu klik.
+
+Di YouTube, Anda harus membuka menu ⋮ dan memilih opsi hapus untuk setiap video. Watch Later Quick Delete menambahkan tombol ✕ ke setiap video di playlist Tonton Nanti Anda yang melakukannya dalam satu klik.
+
+FITUR
+• Hapus dengan satu klik: klik ✕ dan video langsung hilang. Baris akan memudar selama video dihapus.
+• Berfungsi di semua bahasa YouTube: opsi hapus dikenali dari ikonnya, bukan dari teksnya.
+• Menyesuaikan dengan tema terang dan gelap YouTube.
+• Dapat digunakan dengan keyboard.
+• Ringan: hanya beberapa KB JavaScript murni, tanpa dependensi.
+
+PRIVASI
+• Tidak meminta izin apa pun.
+• Tidak mengumpulkan, menyimpan, atau mengirim data apa pun.
+• Tanpa analitik atau pelacakan.
+Ekstensi ini hanya mengklik opsi hapus milik YouTube sendiri untuk Anda, persis seperti yang akan Anda lakukan secara manual.
+
+CARA MENGGUNAKAN
+1. Buka playlist Tonton Nanti Anda (youtube.com/playlist?list=WL).
+2. Klik ✕ di samping video.
+
+Jika ✕ malah bergetar merah, mungkin YouTube telah mengubah tata letaknya. Hapus video melalui menu ⋮ dan laporkan masalahnya di GitHub:
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+Sumber terbuka (lisensi MIT): https://github.com/tberk/youtube-watch-later-quick-delete

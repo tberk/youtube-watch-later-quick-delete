@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "आपकी \"बाद में देखें\" प्लेलिस्ट से वीडियो तुरंत हटाने के लिए एक बटन जोड़ता है।"
+  },
+  "removeButtonTitle": {
+    "message": "\"बाद में देखें\" से हटाएं"
+  },
+  "removeFailed": {
+    "message": "वीडियो नहीं हटाया जा सका। इसके बजाय ⋮ मेन्यू आज़माएं।"
+  }
+}
