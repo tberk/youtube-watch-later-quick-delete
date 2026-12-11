@@ -1,0 +1,25 @@
+Remova vídeos da sua playlist Assistir mais tarde do YouTube com um único clique.
+
+No YouTube, você precisa abrir o menu ⋮ e escolher a opção de remover para cada vídeo. O Watch Later Quick Delete adiciona um botão ✕ a cada vídeo da sua playlist Assistir mais tarde que faz isso com um clique.
+
+RECURSOS
+• Remoção com um clique: clique em ✕ e o vídeo some. A linha esmaece enquanto o vídeo é removido.
+• Funciona em todos os idiomas do YouTube: a opção de remover é reconhecida pelo ícone, não pelo texto.
+• Combina com os temas claro e escuro do YouTube.
+• Pode ser usado pelo teclado.
+• Leve: poucos KB de JavaScript puro, sem dependências.
+
+PRIVACIDADE
+• Não solicita nenhuma permissão.
+• Não coleta, armazena nem envia dados.
+• Sem análises ou rastreamento.
+A extensão apenas clica para você na própria opção de remover do YouTube, exatamente como você faria manualmente.
+
+COMO USAR
+1. Abra sua playlist Assistir mais tarde (youtube.com/playlist?list=WL).
+2. Clique no ✕ ao lado de um vídeo.
+
+Se o ✕ tremer em vermelho, o YouTube pode ter mudado o layout. Remova o vídeo pelo menu ⋮ e informe o problema no GitHub:
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+Código aberto (licença MIT): https://github.com/tberk/youtube-watch-later-quick-delete
