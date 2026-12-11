@@ -76,6 +76,10 @@ Copy `_locales/en/messages.json` to `_locales/<code>/messages.json` (see the
 and translate the `message` values. Leave the keys and `description` fields as
 they are.
 
+Optionally, also translate the store description: copy
+[`store/listings/en.txt`](store/listings/en.txt) to
+`store/listings/<code>.txt`.
+
 ## Releasing
 
 For maintainers:

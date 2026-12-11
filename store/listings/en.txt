@@ -1,0 +1,25 @@
+Remove videos from your YouTube Watch Later playlist with a single click.
+
+YouTube makes you open the ⋮ menu and choose "Remove from Watch later" for every video. Watch Later Quick Delete adds a ✕ button to each video in your Watch Later playlist that does it in one click.
+
+FEATURES
+• One-click removal: click ✕ and the video is gone. The row fades out while it is removed.
+• Works in every YouTube language: the remove option is found by its icon, not its text.
+• Matches YouTube's light and dark themes.
+• Works with the keyboard.
+• Lightweight: a few KB of plain JavaScript, no dependencies.
+
+PRIVACY
+• Requests no permissions.
+• Collects, stores and sends no data.
+• No analytics or tracking.
+The extension only clicks YouTube's own remove option for you, exactly as you would by hand.
+
+HOW TO USE
+1. Open your Watch Later playlist (youtube.com/playlist?list=WL).
+2. Click the ✕ next to a video.
+
+If the ✕ shakes red instead, YouTube may have changed its layout. Remove the video with the ⋮ menu and please report it on GitHub:
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+Open source (MIT license): https://github.com/tberk/youtube-watch-later-quick-delete
