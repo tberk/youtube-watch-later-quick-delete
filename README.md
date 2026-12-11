@@ -6,10 +6,14 @@
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
   </p>
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/screenshot-dark.png">
-    <img alt="The ✕ button next to each video in the Watch Later playlist" src="docs/images/screenshot-light.png">
-  </picture>
+  <details>
+    <summary>Screenshot</summary>
+    <br>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/images/screenshot-dark.png">
+      <img alt="The ✕ button next to each video in the Watch Later playlist" src="docs/images/screenshot-light.png">
+    </picture>
+  </details>
 </div>
 
 YouTube makes you open the **⋮** menu and pick **Remove from Watch later** for every video. This extension adds a **✕** button to each row that does it in one click.
