@@ -7,7 +7,6 @@
 
   <p>
     <a href="https://chromewebstore.google.com/detail/watch-later-quick-delete/lejcgdjekdikgfoofkjhmbabcgjnoklg"><img alt="Chrome Web Store version" src="https://img.shields.io/chrome-web-store/v/lejcgdjekdikgfoofkjhmbabcgjnoklg?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white"></a>
-    <a href="https://chromewebstore.google.com/detail/watch-later-quick-delete/lejcgdjekdikgfoofkjhmbabcgjnoklg"><img alt="Chrome Web Store users" src="https://img.shields.io/chrome-web-store/users/lejcgdjekdikgfoofkjhmbabcgjnoklg"></a>
     <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
   </p>
 
