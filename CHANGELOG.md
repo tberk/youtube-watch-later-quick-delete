@@ -7,7 +7,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
-- Japanese translation.
+- German and Japanese translations.
 
 ## [1.1.0] - 2026-10-25
 

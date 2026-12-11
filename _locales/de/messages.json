@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "Fügt eine Schaltfläche hinzu, mit der du Videos schnell aus deiner „Später ansehen“-Playlist löschen kannst."
+  },
+  "removeButtonTitle": {
+    "message": "Aus „Später ansehen“ entfernen"
+  },
+  "removeFailed": {
+    "message": "Video konnte nicht entfernt werden. Versuche es stattdessen über das ⋮-Menü."
+  }
+}
