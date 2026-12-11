@@ -1,0 +1,32 @@
+/* Shared styles for the store screenshots. Rendered by scripts/images.sh. */
+@import url("../promo/promo.css");
+
+body {
+  width: 1280px;
+  height: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 0;
+  background:
+    radial-gradient(760px 420px at 50% -8%, var(--glow), transparent 70%),
+    var(--bg);
+}
+
+h1 { font-size: 56px; text-align: center; }
+
+.tagline {
+  margin-top: 16px;
+  font-size: 23px;
+  text-align: center;
+}
+
+/* A real screenshot in a window frame */
+.shot {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+.shot img { display: block; width: 100%; }

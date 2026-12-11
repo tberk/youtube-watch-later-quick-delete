@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Store screenshot 3: private and lightweight (1280x800)</title>
+<link rel="stylesheet" href="screenshots.css">
+<style>
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 1040px;
+    margin: auto 0;
+  }
+  .card {
+    display: flex;
+    gap: 22px;
+    padding: 40px 36px;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--panel);
+  }
+  .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    background: #3a2326;
+    color: var(--accent);
+  }
+  .icon svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  h2 { font: 700 28px/1.15 "Space Grotesk", Inter, sans-serif; }
+  .card p { margin-top: 8px; color: var(--text-muted); font-size: 18px; line-height: 1.4; }
+</style>
+</head>
+<body>
+  <h1>Private and lightweight</h1>
+  <p class="tagline">It only clicks YouTube's own remove option for you.</p>
+  <div class="cards">
+    <div class="card">
+      <span class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+      <div><h2>No permissions</h2><p>Runs on YouTube only, with nothing to approve.</p></div>
+    </div>
+    <div class="card">
+      <span class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <div><h2>No data collected</h2><p>Nothing is stored or sent. No analytics, no tracking.</p></div>
+    </div>
+    <div class="card">
+      <span class="icon"><svg viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></span>
+      <div><h2>A few KB</h2><p>Plain JavaScript with no dependencies.</p></div>
+    </div>
+    <div class="card">
+      <span class="icon"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+      <div><h2>Open source</h2><p>MIT licensed. Read every line on GitHub.</p></div>
+    </div>
+  </div>
+</body>
+</html>
