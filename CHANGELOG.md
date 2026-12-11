@@ -7,7 +7,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
-- German, Japanese, Spanish, French, Brazilian Portuguese and Simplified Chinese translations.
+- German, Japanese, Spanish, French, Brazilian Portuguese, Simplified Chinese, Ukrainian and Russian translations.
 
 ## [1.1.0] - 2026-10-25
 

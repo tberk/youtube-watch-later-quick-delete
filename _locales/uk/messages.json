@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "Додає кнопку для швидкого видалення відео зі списку «Переглянути пізніше»."
+  },
+  "removeButtonTitle": {
+    "message": "Видалити зі списку «Переглянути пізніше»"
+  },
+  "removeFailed": {
+    "message": "Не вдалося видалити відео. Скористайтеся меню ⋮."
+  }
+}
