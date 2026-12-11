@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Store screenshot 2: light and dark themes (1280x800)</title>
+<link rel="stylesheet" href="screenshots.css">
+<style>
+  .stage { position: relative; width: 1120px; flex: 1; margin-top: 52px; }
+  .shot { position: absolute; width: 760px; }
+  .light { left: 0; top: 0; }
+  .dark { right: 0; top: 150px; }
+  .label {
+    position: absolute;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--panel);
+    color: #d6d8de;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .light-label { left: 0; top: 400px; }
+  .dark-label { right: 0; top: 112px; }
+</style>
+</head>
+<body>
+  <h1>Fits right in, light or dark</h1>
+  <p class="tagline">The ✕ follows YouTube's theme, so it looks like it was always there.</p>
+  <div class="stage">
+    <div class="shot light"><img src="../../docs/images/screenshot-light.png" alt=""></div>
+    <div class="shot dark"><img src="../../docs/images/screenshot-dark.png" alt=""></div>
+    <span class="label light-label">Light theme</span>
+    <span class="label dark-label">Dark theme</span>
+  </div>
+</body>
+</html>

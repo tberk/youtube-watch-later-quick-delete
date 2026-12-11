@@ -62,9 +62,11 @@ YouTube's light and dark themes.
 
 ## Images
 
-The icons, the store promo logo and tiles, and the README cover are rendered
-from their sources (`icons/*.svg`, `store/promo/*.html`,
-`docs/images/*.html`) with a headless Chromium browser. After changing a
+The icons, the store promo logo, tiles and screenshots, and the README cover
+are rendered from their sources (`icons/*.svg`, `store/promo/*.html`,
+`store/screenshots/*.html`, `docs/images/*.html`) with a headless Chromium
+browser. The store screenshots frame the real screenshots in `docs/images/`,
+so retake those when the extension's look changes. After changing a
 source, run `./scripts/images.sh` and commit the updated PNGs.
 
 ## Pull requests

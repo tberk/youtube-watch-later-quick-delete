@@ -5,10 +5,11 @@
 #   icons/icon.svg               -> icons/icon-{32,48,128}.png, store/logo-1024.png
 #   icons/icon-16.svg            -> icons/icon-16.png (heavier strokes for the toolbar)
 #   store/promo/<name>-WxH.html  -> store/promo/<name>-WxH.png (24-bit, as the stores require)
+#   store/screenshots/<name>-WxH.html -> store/screenshots/<name>-WxH.png (24-bit)
 #   docs/images/<name>-WxH.html  -> docs/images/<name>.png (2x, for sharp README display)
 #
-# The promo tiles and the README cover load their fonts from Google Fonts, so
-# rendering them needs a network connection.
+# The promo tiles, store screenshots and README cover load their fonts from
+# Google Fonts, so rendering them needs a network connection.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -109,7 +110,7 @@ icon icons/icon.svg 48 0 icons/icon-48.png
 icon icons/icon.svg 128 8 icons/icon-128.png
 icon icons/icon.svg 1024 0 store/logo-1024.png
 
-for html in store/promo/*.html; do
+for html in store/promo/*.html store/screenshots/*.html; do
   name=${html%.html}
   size=${name##*-}
   shot "file://$root/$html" "${size%x*}" "${size#*x}" 1 "$root/$name.png"
