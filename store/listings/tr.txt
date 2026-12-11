@@ -1,0 +1,25 @@
+YouTube Daha Sonra İzle oynatma listenizdeki videoları tek tıkla kaldırın.
+
+YouTube'da her video için ⋮ menüsünü açıp kaldırma seçeneğini seçmeniz gerekir. Watch Later Quick Delete, Daha Sonra İzle listenizdeki her videoya bu işi tek tıkla yapan bir ✕ düğmesi ekler.
+
+ÖZELLİKLER
+• Tek tıkla kaldırma: ✕ işaretine tıklayın, video listeden çıksın. Video kaldırılırken satır soluklaşır.
+• Her YouTube dilinde çalışır: kaldırma seçeneği metninden değil simgesinden bulunur.
+• YouTube'un açık ve koyu temalarına uyum sağlar.
+• Klavyeyle de kullanılabilir.
+• Hafif: birkaç KB'lık sade JavaScript, hiçbir bağımlılık yok.
+
+GİZLİLİK
+• Hiçbir izin istemez.
+• Hiçbir veri toplamaz, saklamaz veya göndermez.
+• Analiz ya da izleme aracı kullanmaz.
+Eklenti yalnızca YouTube'un kendi kaldırma seçeneğine sizin yerinize tıklar, tıpkı elle yaptığınız gibi.
+
+NASIL KULLANILIR
+1. Daha Sonra İzle oynatma listenizi açın (youtube.com/playlist?list=WL).
+2. Bir videonun yanındaki ✕ işaretine tıklayın.
+
+✕ bunun yerine kırmızı renkte titrerse YouTube sayfa düzenini değiştirmiş olabilir. Videoyu ⋮ menüsünden kaldırın ve lütfen sorunu GitHub'da bildirin:
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+Açık kaynak (MIT lisansı): https://github.com/tberk/youtube-watch-later-quick-delete

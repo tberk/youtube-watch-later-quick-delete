@@ -1,0 +1,25 @@
+Entferne Videos mit nur einem Klick aus deiner YouTube-Playlist „Später ansehen“.
+
+Bei YouTube musst du für jedes Video das ⋮-Menü öffnen und die Option zum Entfernen auswählen. Watch Later Quick Delete fügt jedem Video in deiner „Später ansehen“-Playlist eine ✕-Schaltfläche hinzu, die das mit einem Klick erledigt.
+
+FUNKTIONEN
+• Mit einem Klick entfernen: Klicke auf ✕ und das Video ist weg. Die Zeile wird ausgeblendet, während das Video entfernt wird.
+• Funktioniert in jeder YouTube-Sprache: Die Option zum Entfernen wird an ihrem Symbol erkannt, nicht am Text.
+• Passt sich dem hellen und dunklen Design von YouTube an.
+• Lässt sich auch per Tastatur bedienen.
+• Schlank: wenige KB reines JavaScript, keine Abhängigkeiten.
+
+DATENSCHUTZ
+• Benötigt keine Berechtigungen.
+• Erfasst, speichert und überträgt keine Daten.
+• Keine Analyse- oder Tracking-Tools.
+Die Erweiterung klickt nur für dich auf YouTubes eigene Option zum Entfernen, genau wie du es von Hand tun würdest.
+
+SO GEHT'S
+1. Öffne deine „Später ansehen“-Playlist (youtube.com/playlist?list=WL).
+2. Klicke neben einem Video auf ✕.
+
+Wenn das ✕ stattdessen rot wackelt, hat YouTube vielleicht sein Layout geändert. Entferne das Video dann über das ⋮-Menü und melde das Problem bitte auf GitHub:
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+Open Source (MIT-Lizenz): https://github.com/tberk/youtube-watch-later-quick-delete
