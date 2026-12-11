@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Watch Later Quick Delete for YouTube"
+  },
+  "extDescription": {
+    "message": "Adiciona um botão para excluir rapidamente vídeos da sua playlist Assistir mais tarde."
+  },
+  "removeButtonTitle": {
+    "message": "Remover de Assistir mais tarde"
+  },
+  "removeFailed": {
+    "message": "Não foi possível remover o vídeo. Tente usar o menu ⋮."
+  }
+}

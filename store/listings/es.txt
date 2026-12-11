@@ -1,0 +1,25 @@
+Quita vídeos de tu lista Ver más tarde de YouTube con un solo clic.
+
+YouTube te obliga a abrir el menú ⋮ y elegir la opción para quitar cada vídeo. Watch Later Quick Delete añade un botón ✕ a cada vídeo de tu lista Ver más tarde que lo hace con un clic.
+
+FUNCIONES
+• Quitar con un clic: haz clic en ✕ y el vídeo desaparece. La fila se atenúa mientras se quita.
+• Funciona en todos los idiomas de YouTube: la opción para quitar se reconoce por su icono, no por su texto.
+• Se adapta a los temas claro y oscuro de YouTube.
+• Se puede usar con el teclado.
+• Ligera: unos pocos KB de JavaScript, sin dependencias.
+
+PRIVACIDAD
+• No solicita ningún permiso.
+• No recopila, guarda ni envía datos.
+• Sin análisis ni seguimiento.
+La extensión solo hace clic por ti en la propia opción de YouTube para quitar el vídeo, igual que lo harías a mano.
+
+CÓMO SE USA
+1. Abre tu lista Ver más tarde (youtube.com/playlist?list=WL).
+2. Haz clic en la ✕ junto a un vídeo.
+
+Si la ✕ tiembla en rojo, puede que YouTube haya cambiado su diseño. Quita el vídeo con el menú ⋮ e infórmanos en GitHub:
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+Código abierto (licencia MIT): https://github.com/tberk/youtube-watch-later-quick-delete

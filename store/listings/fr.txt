@@ -1,0 +1,25 @@
+Supprimez des vidéos de votre playlist YouTube « À regarder plus tard » en un seul clic.
+
+Sur YouTube, il faut ouvrir le menu ⋮ et choisir l'option de suppression pour chaque vidéo. Watch Later Quick Delete ajoute un bouton ✕ à chaque vidéo de votre playlist « À regarder plus tard » qui le fait en un clic.
+
+FONCTIONNALITÉS
+• Suppression en un clic : cliquez sur ✕ et la vidéo disparaît. La ligne s'estompe pendant la suppression.
+• Fonctionne dans toutes les langues de YouTube : l'option de suppression est reconnue à son icône, pas à son texte.
+• S'adapte aux thèmes clair et sombre de YouTube.
+• Utilisable au clavier.
+• Légère : quelques Ko de JavaScript, sans dépendances.
+
+CONFIDENTIALITÉ
+• Ne demande aucune autorisation.
+• Ne collecte, ne stocke et n'envoie aucune donnée.
+• Aucune mesure d'audience ni aucun suivi.
+L'extension se contente de cliquer pour vous sur l'option de suppression de YouTube, exactement comme vous le feriez à la main.
+
+UTILISATION
+1. Ouvrez votre playlist « À regarder plus tard » (youtube.com/playlist?list=WL).
+2. Cliquez sur le ✕ à côté d'une vidéo.
+
+Si le ✕ tremble en rouge, YouTube a peut-être modifié sa mise en page. Supprimez la vidéo avec le menu ⋮ et signalez-le sur GitHub :
+https://github.com/tberk/youtube-watch-later-quick-delete/issues
+
+Open source (licence MIT) : https://github.com/tberk/youtube-watch-later-quick-delete
