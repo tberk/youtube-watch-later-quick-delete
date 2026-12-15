@@ -2,7 +2,8 @@
 # Renders the project's images from their sources with a headless Chromium
 # browser. Set CHROME to the browser binary if it isn't found.
 #
-#   icons/icon.svg               -> icons/icon-{32,48,128}.png, store/logo-1024.png
+#   icons/icon.svg               -> icons/icon-{32,48,128}.png, store/logo-1024.png,
+#                                   store/icon-128.png (Chrome Web Store icon, 96px art + 16px margin)
 #   icons/icon-16.svg            -> icons/icon-16.png (heavier strokes for the toolbar)
 #   store/promo/<name>-WxH.html  -> store/promo/<name>-WxH.png (24-bit, as the stores require)
 #   store/screenshots/<name>-WxH.html -> store/screenshots/<name>-WxH.png (24-bit)
@@ -109,6 +110,7 @@ icon icons/icon.svg 32 0 icons/icon-32.png
 icon icons/icon.svg 48 0 icons/icon-48.png
 icon icons/icon.svg 128 8 icons/icon-128.png
 icon icons/icon.svg 1024 0 store/logo-1024.png
+icon icons/icon.svg 128 16 store/icon-128.png
 
 for html in store/promo/*.html store/screenshots/*.html; do
   name=${html%.html}
